@@ -48,7 +48,7 @@ As instruções serão atualizadas a cada etapa do projeto.
 
 ```bash
 # Clone o repositório
-git clone <url-do-repositorio>
+git clone <https://github.com/GuicesarS/taskflow>
 
 # Entre na pasta do projeto
 cd taskflow
