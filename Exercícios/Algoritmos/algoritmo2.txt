@@ -1,0 +1,21 @@
+ALGORITMO MarcarTarefaFeita
+VARIÁVEIS
+    tarefas : lista de texto
+    concluidas : lista de lógico
+    numeroTarefa : inteiro
+INÍCIO
+    ESCREVA "DIGITE O NÚMERO DA TAREFA CONCLUÍDA:"
+    LEIA numeroTarefa
+
+    SE numeroTarefa >= 1 E numeroTarefa <= tamanho(tarefas) ENTÃO
+
+        SE concluidas[numeroTarefa] = VERDADEIRO ENTÃO
+            ESCREVA "A TAREFA INFORMADA JÁ FOI CONCLUÍDA!"
+        SENÃO
+            concluidas[numeroTarefa] <- VERDADEIRO
+            ESCREVA "TAREFA MARCADA COMO CONCLUÍDA!"
+        FIM SE
+    SENÃO
+        ESCREVA "TAREFA NÃO ENCONTRADA."
+    FIM SE
+FIM

@@ -1,0 +1,15 @@
+ALGORITMO InserirTarefa
+VARIÁVEIS
+    calendario : lista de texto
+    tarefa : texto
+INÍCIO
+    ESCREVA "INFORME A TAREFA DESEJADA: "
+    LEIA tarefa
+
+    SE tarefa  <> "" ENTÃO
+         adicionar tarefa no calendario
+         ESCREVA "TAREFA ADICIONADA COM SUCESSO."
+    SENÃO  
+        ESCREVA "DADOS INVÁLIDOS! TENTE NOVAMENTE."
+    FIM SE
+FIM
