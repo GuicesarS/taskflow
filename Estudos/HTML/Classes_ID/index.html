@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atributos de ID e Classes</title>
+
+    <style>
+        h1 { /* Seleciona todos os elementos h1 */
+            color: red;
+        }
+        p {
+            color: blue;
+        }
+
+        #atribute-two { /* Seleciona o elemento com o id "atribute-two" */
+            color: green;
+        }
+
+        .classe{ /* Seleciona todos os elementos com a classe "classe", porém o id é mais específico e sobressai mantendo a prioridade */
+            color: purple;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="atribute" class="classe">IDs e Classes</h1> <!-- Ids devem ser únicos, não podem se repetir -->
+    <h1 id="atribute-two" class="classe">IDs e Classes</h1> <!-- Classes podem ser reutilizadas -->
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem velit eveniet illo cumque praesentium illum iusto eligendi assumenda atque quis perspiciatis nulla rerum ea commodi maxime reiciendis, facilis molestiae. Laudantium..</p>
+</body>
+</html>
