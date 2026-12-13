@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulários Interativos</title>
+</head>
+
+<body>
+    <h1>Formulários Interativos</h1>
+    <h2>Preencha o formulário abaixo:</h2>
+
+    <!-- action: define o destino dos dados do formulário. -->
+    <!-- method="get": envia os dados como parâmetros na URL. -->
+    <!-- method="post": envia os dados no corpo da requisição HTTP,
+         sem expô-los na URL. Isso não significa que estejam criptografados. -->
+
+    <form action="./resultado.html" method="get">
+
+        <!-- O for do label deve corresponder ao id do campo. -->
+        <!-- id: identifica unicamente o elemento na página. -->
+        <!-- name: identifica o dado enviado pelo formulário. -->
+        <!-- O id e o name não precisam ser iguais. -->
+
+        <label for="name">Nome:</label>
+        <input type="text" id="name" name="name">
+
+        <br><br>
+
+        <!-- type="email": campo com validação básica do formato do email. -->
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email">
+
+        <br><br>
+
+        <!-- textarea: campo de texto que permite escrever várias linhas. -->
+
+        <label for="description">Sobre você:</label>
+        <textarea id="description" name="description"></textarea>
+
+        <br><br>
+
+        <!-- type="date": permite selecionar uma data. -->
+
+        <label for="birthdate">Data de Nascimento:</label>
+        <input type="date" id="birthdate" name="birthdate">
+
+        <br><br>
+
+        <!-- select: apresenta uma lista de opções para seleção. -->
+        <!-- option: representa cada opção disponível. -->
+        <!-- value: valor enviado quando a opção é selecionada. -->
+        <!-- Por padrão, o select permite selecionar apenas uma opção. -->
+        <!-- O atributo multiple permite selecionar várias opções. -->
+
+        <label for="gender">Gênero:</label>
+        <select id="gender" name="gender">
+            <option value="male">Masculino</option>
+            <option value="female">Feminino</option>
+            <option value="other">Outro</option>
+        </select>
+
+        <br><br>
+
+        <!-- type="submit": dispara o envio do formulário. -->
+        <!-- Neste input, value define o texto exibido no botão. -->
+
+        <input type="submit" value="Enviar">
+
+    </form>
+</body>
+
+<!-- fieldset: utilizado para agrupar campos de um formulário
+     que possuem uma relação entre si.
+
+     Não é obrigatório, mas é útil para organizar grupos
+     de informações e melhorar a acessibilidade. -->
+
+<!-- legend: define o título do grupo criado pelo fieldset. -->
+
+</html>
