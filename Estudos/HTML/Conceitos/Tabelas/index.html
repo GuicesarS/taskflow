@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Conceitos de Tabelas</title>
+
+    <style>
+
+        table {
+            border-collapse: collapse; /* Colapsa as bordas da tabela */
+            
+        }
+        table td, table th{
+            border: 1px solid #ccc;
+            padding: 8px;
+            text-align:left;
+        }
+
+    </style>
+</head>
+<body>
+    <p>Este documento demonstra conceitos básicos de tabelas em HTML.</p>
+    <table>
+        <caption>Exemplo de Tabela com Cabeçalho, Corpo e Rodapé</caption> <!-- Legenda da tabela -->
+        <thead> <!-- Cabeçalho da tabela -->
+            <tr> <!-- Linha do cabeçalho -->
+                <th scope="col">ID</th> <!-- Cabeçalho da coluna -->
+                <th scope="col">Nome</th>
+                <th scope="col">Idade</th> <!-- scope="col" define que esta célula é um cabeçalho de coluna -->
+                <th scope="col">Cidade</th>
+            </tr>
+        </thead>
+
+        <tbody> <!-- Corpo da tabela -->
+            <tr> <!-- Linha de dados -->
+                <th scope="row">1</th> <!-- scope="row" define que esta célula é um cabeçalho de linha -->
+                <td>Ana</td>
+                <td>28</td>
+                <td>Lisboa</td>
+            </tr>
+
+            <tr>
+                <th scope="row">2</th>
+                <td>Bruno</td>
+                <td>34</td>
+                <td>Porto</td>
+            </tr>
+            <tr>
+                <th scope="row">3</th>
+                <td>Catarina</td>
+                <td>22</td>
+                <td>Coimbra</td>
+            </tr>
+        </tbody>
+
+        <tfoot> <!-- Rodapé da tabela -->
+            <tr>
+                <td colspan="4">Total de Registos: 3</td> <!-- Célula que abrange várias colunas -->
+            </tr>
+        </tfoot>
+    </table>
+    
+</body>
+</html>
