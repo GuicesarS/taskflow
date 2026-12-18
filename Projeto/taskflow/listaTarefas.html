@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TaskFlow - Página para listar tarefas no sistema de gestão de tarefas">
+    <title>TaskFlow - Lista de Tarefas</title>
+</head>
+
+<body>
+    <header>
+        <h1>TaskFlow - Gestão de Tarefas</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Página Inicial</a></li>
+                <li><a href="adicionarTarefa.html">Adicionar Tarefa</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+        <section>
+            <h2>Lista de Tarefas</h2>
+            <p>Abaixo encontra-se a lista de tarefas atualmente registadas no sistema. Utilize os botões de ação para
+                gerir cada tarefa.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Título</th>
+                        <th>Descrição</th>
+                        <th>Data Limite</th>
+                        <th>Prioridade</th>
+                        <th>Estado</th>
+                        <th>Concluída</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td><b>Estudar JavaScript</b></td>
+                        <td>Aprender os conceitos básicos de JavaScript</td>
+                        <td>2026-12-31</td>
+                        <td>Alta</td>
+                        <td>Em Progresso</td>
+                        <td><input type="checkbox" aria-label="Marcar Estudar JavaScript como concluída"></td>
+                        <td>
+                            <button aria-label="Editar Estudar JavaScript">Editar</button>
+                            <button aria-label="Eliminar Estudar JavaScript">Eliminar</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><b>Estudar React</b></td>
+                        <td>Rever os conceitos e funcionalidades do React</td>
+                        <td>2027-01-12</td>
+                        <td>Média</td>
+                        <td>Pendente</td>
+                        <td><input type="checkbox" aria-label="Marcar Estudar React como concluída"></td>
+                        <td>
+                            <button aria-label="Editar Estudar React">Editar</button>
+                            <button aria-label="Eliminar Estudar React">Eliminar</button>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td><b>Criar uma página web</b></td>
+                        <td>Desenvolver uma página web com HTML e CSS</td>
+                        <td>2027-02-20</td>
+                        <td>Alta</td>
+                        <td>Pendente</td>
+                        <td><input type="checkbox" aria-label="Marcar Criar uma página web como concluída">
+                        </td>
+                        <td>
+                            <button aria-label="Editar Criar uma página web">Editar</button>
+                            <button aria-label="Eliminar Criar uma página web">Eliminar</button>
+                        </td>
+                    </tr>
+
+                </tbody>
+            </table>
+
+
+        </section>
+    </main>
+
+    <hr>
+    <footer>
+        <p>TaskFlow - Projeto de Gestão de Tarefas FullStack</p>
+    </footer>
+
+</body>
+
+</html>
