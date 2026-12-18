@@ -9,45 +9,84 @@
 
 ## 📖 Sobre o projeto
 
-O **TaskFlow** é uma aplicação para organizar tarefas do dia a dia: criar, consultar, editar e eliminar tarefas, acompanhando o estado de cada uma.
+O **TaskFlow** é uma aplicação Web que tem como objetivo facilitar a organização e a gestão de tarefas do dia a dia, permitindo criar, consultar, editar, concluir e eliminar tarefas.
 
-O projeto é **evolutivo**: cresce ao longo dos módulos do curso. Cada etapa acrescenta uma tecnologia nova e melhora o que já existe, pelo que o repositório serve também como registo do meu percurso de aprendizagem.
+O projeto será desenvolvido progressivamente ao longo dos módulos do curso, aplicando os conhecimentos adquiridos em cada etapa.
+
+Este repositório serve também como registo da minha evolução e aprendizagem no desenvolvimento Web FullStack.
 
 ---
 
 ## 🧱 Módulo 2 — Estrutura HTML
 
-Nesta etapa foi construída a **estrutura HTML** da aplicação, preparando-a para receber CSS e JavaScript nos módulos seguintes. Não foram usados CSS, JavaScript nem back-end.
+Nesta etapa foi desenvolvida a estrutura HTML da aplicação, com foco na organização do código, na utilização de elementos semânticos, na acessibilidade e nas boas práticas de desenvolvimento Web.
 
-### Páginas
+Foi utilizada uma pequena regra de CSS interno para controlar o espaçamento entre os campos do formulário. A estilização completa, a interatividade com JavaScript e o back-end serão desenvolvidos nos próximos módulos.
 
-| Ficheiro | Conteúdo |
-|----------|----------|
-| `index.html` | Página inicial, com a apresentação do TaskFlow |
-| `adicionarTarefa.html` | Formulário para criar uma nova tarefa |
-| `listaTarefas.html` | Tabela com as tarefas registadas e as respetivas ações |
+### Páginas desenvolvidas
 
-As três páginas partilham o mesmo cabeçalho, menu de navegação e rodapé.
+| Ficheiro | Descrição |
+|---|---|
+| `index.html` | Página inicial com a apresentação do TaskFlow. |
+| `adicionarTarefa.html` | Formulário para adicionar novas tarefas. |
+| `listaTarefas.html` | Tabela com a listagem das tarefas e as respetivas ações. |
 
-### Operações CRUD representadas
+Todas as páginas possuem uma estrutura consistente, com cabeçalho, menu de navegação, conteúdo principal e rodapé.
 
-Nesta fase as operações ainda **não são funcionais**: estão apenas representadas na interface, e serão implementadas nos próximos módulos.
+### Operações CRUD
 
-| Operação | Como está representada |
-|----------|------------------------|
-| **Create** (criar) | Formulário com título, descrição, data limite e prioridade, e o botão "Adicionar Tarefa" |
-| **Read** (consultar) | Tabela com três tarefas fictícias: título, descrição, data limite, prioridade e estado |
-| **Update** (atualizar) | Botão "Editar" e caixa de seleção para marcar a tarefa como concluída |
-| **Delete** (eliminar) | Botão "Eliminar" em cada tarefa |
+Nesta fase, as operações CRUD estão apenas representadas na interface HTML. A implementação das suas funcionalidades será realizada nos próximos módulos.
 
-### Boas práticas aplicadas
+| Operação | Representação na interface |
+|---|---|
+| **Create — Criar** | Formulário com título, descrição, data limite, prioridade e botão de submissão. |
+| **Read — Consultar** | Tabela com três tarefas fictícias e as respetivas informações. |
+| **Update — Atualizar** | Botão de edição e caixa de seleção para marcar uma tarefa como concluída. |
+| **Delete — Eliminar** | Botão de eliminação associado a cada tarefa. |
 
-- **Estrutura base completa:** `DOCTYPE`, idioma (`lang="pt-PT"`) e metadados `charset`, `viewport` e `description` em todas as páginas.
-- **HTML semântico:** `header`, `nav`, `main`, `section` e `footer`, com uma hierarquia de títulos lógica (um `h1` por página e secções com `h2`).
-- **Formulário acessível:** cada campo tem um `label` associado, tipos adequados (`text`, `date`, `select`, `textarea`) e validação nativa com `required`.
-- **Acessibilidade na tabela:** as caixas de seleção e os botões têm `aria-label` com o nome da tarefa (por exemplo, "Editar Estudar React"), para que os leitores de ecrã saibam a que tarefa se referem.
-- **Navegação por teclado:** todos os links, campos e botões são elementos nativos e por isso acessíveis com a tecla Tab.
-- **Validação:** documentos verificados no [W3C Nu HTML Checker](https://validator.w3.org/nu/).
+---
+
+## 📚 Conceitos e boas práticas aplicadas
+
+### Estrutura e HTML semântico
+
+- Utilização de `DOCTYPE` e definição do idioma com `lang="pt-PT"`.
+- Configuração dos metadados `charset`, `viewport` e `description`.
+- Utilização de elementos semânticos como `header`, `nav`, `main`, `section` e `footer`.
+- Organização hierárquica dos títulos com `h1` e `h2`.
+- Indentação e organização do código para facilitar a leitura e a manutenção.
+
+### Formulários
+
+- Associação dos elementos `label` aos respetivos campos através dos atributos `for` e `id`.
+- Utilização do atributo `name` para identificar os dados do formulário.
+- Utilização de elementos adequados a cada informação: `input`, `textarea` e `select`.
+- Validação nativa dos campos obrigatórios através do atributo `required`.
+- Utilização de `button type="submit"` para representar a submissão do formulário.
+- Agrupamento dos campos através de elementos `div`, evitando a utilização de `br` para criar espaçamentos.
+- Reutilização da classe `form-group` para controlar o espaçamento entre os grupos de campos através de CSS interno.
+
+### Tabelas
+
+- Utilização dos elementos `table`, `thead`, `tbody`, `tr`, `th` e `td` para estruturar os dados.
+- Separação entre os cabeçalhos e os dados da tabela.
+- Utilização de `scope="col"` para identificar os cabeçalhos das colunas.
+- Utilização de `scope="row"` para identificar os cabeçalhos das linhas.
+- Utilização de cabeçalhos semânticos para identificar cada tarefa, em vez de recorrer apenas à formatação visual com a tag `b`.
+
+### Acessibilidade
+
+- Associação dos campos do formulário aos respetivos rótulos.
+- Utilização do atributo `aria-label` nos botões de edição, eliminação e nas caixas de seleção, identificando a tarefa associada a cada ação.
+- Utilização do atributo `scope` para facilitar a interpretação dos dados das tabelas por tecnologias de apoio, como leitores de ecrã.
+- Utilização de elementos HTML nativos que permitem a navegação através do teclado.
+
+### Versionamento
+
+- Utilização do Git para controlo de versões.
+- Utilização do GitHub para alojamento do código-fonte.
+- Commits descritivos em inglês, identificando as alterações realizadas ao longo do desenvolvimento.
+- Preservação dos exercícios e dos conteúdos desenvolvidos nos módulos anteriores.
 
 ---
 
@@ -55,62 +94,92 @@ Nesta fase as operações ainda **não são funcionais**: estão apenas represen
 
 ```
 taskflow/
-├── Estudos/HTML/Conceitos/   # Exercícios de estudo dos conceitos de HTML
+├── Estudos/
+│   └── HTML/
+│       └── Conceitos/
 ├── Exercícios/
-│   ├── Algoritmos/           # Algoritmos do Módulo 1
-│   └── Fluxogramas/          # Fluxogramas do Módulo 1
-├── Projeto/taskflow/         # Aplicação TaskFlow (Módulo 2)
-│   ├── index.html
-│   ├── adicionarTarefa.html
-│   └── listaTarefas.html
+│   ├── Algoritmos/
+│   └── Fluxogramas/
+├── Projeto/
+│   └── taskflow/
+│       ├── index.html
+│       ├── adicionarTarefa.html
+│       └── listaTarefas.html
 └── README.md
 ```
 
+- **Estudos:** exemplos e exercícios realizados durante a aprendizagem.
+- **Exercícios:** atividades desenvolvidas ao longo dos módulos.
+- **Projeto:** código-fonte da aplicação TaskFlow.
+
 ---
 
-## 🚀 Como visualizar
+## 🚀 Como executar o projeto
+
+### 1. Clonar o repositório
 
 ```bash
-# Clonar o repositório
 git clone https://github.com/GuicesarS/taskflow.git
+```
 
-# Entrar na pasta da aplicação
+### 2. Aceder à pasta da aplicação
+
+```bash
 cd taskflow/Projeto/taskflow
 ```
 
-Depois, basta abrir o ficheiro `index.html` num navegador: não é preciso instalar nada nem iniciar um servidor. A partir da página inicial, o menu dá acesso às outras páginas.
+### 3. Abrir a aplicação
 
----
+Abrir o ficheiro `index.html` num navegador Web.
 
-## 🗺️ Roadmap de evolução
-
-| Etapa | Tecnologia | O que será feito | Estado |
-|:-----:|------------|------------------|:------:|
-| 0 | **Lógica** | Algoritmos e fluxogramas | ✅ Concluído |
-| 1 | **HTML** | Estrutura das páginas e marcação semântica | ✅ Concluído |
-| 2 | **CSS** | Estilização, layout responsivo e identidade visual | ⏳ Pendente |
-| 3 | **JavaScript** | Interatividade: adicionar, editar, concluir e eliminar tarefas | ⏳ Pendente |
-| 4 | **TypeScript** | Tipagem do código para mais segurança e organização | ⏳ Pendente |
-| 5 | **Node.js** | Back-end com API para guardar e obter as tarefas | ⏳ Pendente |
-| 6 | **React** | Reconstrução do front-end com componentes reutilizáveis | ⏳ Pendente |
-
-> Legenda: ⏳ Pendente · 🚧 Em curso · ✅ Concluído
+Nesta etapa, não é necessário instalar dependências ou iniciar um servidor.
 
 ---
 
 ## 🛠️ Tecnologias
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-</p>
+### Tecnologias utilizadas
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+> O CSS foi utilizado apenas para pequenos ajustes de espaçamento no formulário.
+
+### Tecnologias previstas
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+
+---
+
+## 🗺️ Roadmap
+
+| Etapa | Tecnologia | Objetivo | Estado |
+|:---:|---|---|:---:|
+| 1 | Lógica de programação | Algoritmos e fluxogramas | ✅ Concluído |
+| 2 | HTML | Estrutura semântica das páginas | ✅ Concluído |
+| 3 | CSS | Estilização e design responsivo | ⏳ Pendente |
+| 4 | JavaScript | Interatividade e manipulação do DOM | ⏳ Pendente |
+| 5 | TypeScript | Tipagem e organização do código | ⏳ Pendente |
+| 6 | Node.js | Desenvolvimento do back-end e API | ⏳ Pendente |
+| 7 | React | Desenvolvimento do front-end com componentes reutilizáveis | ⏳ Pendente |
+
+> Legenda: ⏳ Pendente · 🚧 Em desenvolvimento · ✅ Concluído
+
+---
+
+## 🔍 Validação
+
+A validação da estrutura HTML pode ser realizada através do [W3C Nu HTML Checker](https://validator.w3.org/nu/).
 
 ---
 
 ## 👤 Autor
 
-Desenvolvido por **Guilherme César Soares Silva** no âmbito da disciplina **Desenvolvimento Web FullStack** — **Universidade Twofold**.
+Desenvolvido por **Guilherme César Soares Silva** no âmbito da disciplina de **Desenvolvimento Web FullStack — Universidade Twofold**.
+
+[GitHub — GuicesarS](https://github.com/GuicesarS)
