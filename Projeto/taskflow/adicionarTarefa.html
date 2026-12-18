@@ -6,6 +6,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="TaskFlow - Página para adicionar tarefas ao sistema de gestão de tarefas">
     <title>TaskFlow - Adicionar Tarefa</title>
+
+    <style>
+        .form-group {
+             margin-bottom: 15px; /* Espaçamento entre os grupos de formulário */
+        }
+    </style>
 </head>
 
 <body>
@@ -30,31 +36,32 @@
             <h2>Formulário de Adição de Tarefas</h2>
             <p>Preencha os detalhes da tarefa que deseja adicionar ao sistema.</p>
             <form action="index.html" method="get">
-                <label for="taskTitle">Título da Tarefa:</label>
-                <input type="text" id="taskTitle" name="taskTitle" required>
 
-                <br><br>
+                <div class ="form-group">
+                    <label for="taskTitle">Título da Tarefa:</label>
+                    <input type="text" id="taskTitle" name="taskTitle" required>
+                </div>
 
-                <label for="description">Descrição:</label>
-                <textarea id="description" name="description" required></textarea>
+                <div class="form-group">
+                    <label for="taskDescription">Descrição da Tarefa:</label>
+                    <textarea id="taskDescription" name="taskDescription" required></textarea>
+                </div>
 
-                <br><br>
+                <div class="form-group">
+                    <label for="taskDuedate">Data Limite:</label>
+                    <input type="date" id="taskDuedate" name="taskDuedate" required>
+                </div>
 
-                <label for="duedate">Data Limite:</label>
-                <input type="date" id="duedate" name="duedate" required>
+                <div class="form-group">
+                    <label for="taskPriority">Prioridade:</label>
+                    <select id="taskPriority" name="taskPriority">
+                        <option value="low">Baixa</option>
+                        <option value="medium">Média</option>
+                        <option value="high">Alta</option>
+                    </select>
+                </div>
 
-                <br><br>
-
-                <label for="priority">Prioridade:</label>
-                <select id="priority" name="priority">
-                    <option value="low">Baixa</option>
-                    <option value="medium">Média</option>
-                    <option value="high">Alta</option>
-                </select>
-
-                <br><br>
-
-                <input type="submit" value="Adicionar Tarefa">
+                <button type="submit">Adicionar Tarefa</button>
             </form>
 
         </section>
