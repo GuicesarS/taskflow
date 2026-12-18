@@ -1,31 +1,100 @@
 # 📋 TaskFlow
 
-> Aplicação de gerenciamento de tarefas desenvolvida como trabalho acadêmico da faculdade.
+> Aplicação Web de gestão de tarefas (To-Do List), desenvolvida como projeto integrador da disciplina de Desenvolvimento Web FullStack.
 
 ![Status](https://img.shields.io/badge/status-em%20desenvolvimento-yellow)
+![Módulo atual](https://img.shields.io/badge/módulo%20atual-2%20·%20HTML-E34F26)
 
 ---
 
 ## 📖 Sobre o projeto
 
-O **TaskFlow** é uma aplicação para organizar tarefas do dia a dia: criar, acompanhar e concluir atividades de forma simples e visual.
+O **TaskFlow** é uma aplicação para organizar tarefas do dia a dia: criar, consultar, editar e eliminar tarefas, acompanhando o estado de cada uma.
 
-Este projeto é **evolutivo**: ele vai crescer ao longo do semestre, conforme novos conteúdos forem apresentados nas aulas. Cada etapa adiciona uma tecnologia nova e melhora o que já foi feito, de modo que o repositório também sirva como registro do meu aprendizado.
+O projeto é **evolutivo**: cresce ao longo dos módulos do curso. Cada etapa acrescenta uma tecnologia nova e melhora o que já existe, pelo que o repositório serve também como registo do meu percurso de aprendizagem.
+
+---
+
+## 🧱 Módulo 2 — Estrutura HTML
+
+Nesta etapa foi construída a **estrutura HTML** da aplicação, preparando-a para receber CSS e JavaScript nos módulos seguintes. Não foram usados CSS, JavaScript nem back-end.
+
+### Páginas
+
+| Ficheiro | Conteúdo |
+|----------|----------|
+| `index.html` | Página inicial, com a apresentação do TaskFlow |
+| `adicionarTarefa.html` | Formulário para criar uma nova tarefa |
+| `listaTarefas.html` | Tabela com as tarefas registadas e as respetivas ações |
+
+As três páginas partilham o mesmo cabeçalho, menu de navegação e rodapé.
+
+### Operações CRUD representadas
+
+Nesta fase as operações ainda **não são funcionais**: estão apenas representadas na interface, e serão implementadas nos próximos módulos.
+
+| Operação | Como está representada |
+|----------|------------------------|
+| **Create** (criar) | Formulário com título, descrição, data limite e prioridade, e o botão "Adicionar Tarefa" |
+| **Read** (consultar) | Tabela com três tarefas fictícias: título, descrição, data limite, prioridade e estado |
+| **Update** (atualizar) | Botão "Editar" e caixa de seleção para marcar a tarefa como concluída |
+| **Delete** (eliminar) | Botão "Eliminar" em cada tarefa |
+
+### Boas práticas aplicadas
+
+- **Estrutura base completa:** `DOCTYPE`, idioma (`lang="pt-PT"`) e metadados `charset`, `viewport` e `description` em todas as páginas.
+- **HTML semântico:** `header`, `nav`, `main`, `section` e `footer`, com uma hierarquia de títulos lógica (um `h1` por página e secções com `h2`).
+- **Formulário acessível:** cada campo tem um `label` associado, tipos adequados (`text`, `date`, `select`, `textarea`) e validação nativa com `required`.
+- **Acessibilidade na tabela:** as caixas de seleção e os botões têm `aria-label` com o nome da tarefa (por exemplo, "Editar Estudar React"), para que os leitores de ecrã saibam a que tarefa se referem.
+- **Navegação por teclado:** todos os links, campos e botões são elementos nativos e por isso acessíveis com a tecla Tab.
+- **Validação:** documentos verificados no [W3C Nu HTML Checker](https://validator.w3.org/nu/).
+
+---
+
+## 🗂️ Estrutura do repositório
+
+```
+taskflow/
+├── Estudos/HTML/Conceitos/   # Exercícios de estudo dos conceitos de HTML
+├── Exercícios/
+│   ├── Algoritmos/           # Algoritmos do Módulo 1
+│   └── Fluxogramas/          # Fluxogramas do Módulo 1
+├── Projeto/taskflow/         # Aplicação TaskFlow (Módulo 2)
+│   ├── index.html
+│   ├── adicionarTarefa.html
+│   └── listaTarefas.html
+└── README.md
+```
+
+---
+
+## 🚀 Como visualizar
+
+```bash
+# Clonar o repositório
+git clone https://github.com/GuicesarS/taskflow.git
+
+# Entrar na pasta da aplicação
+cd taskflow/Projeto/taskflow
+```
+
+Depois, basta abrir o ficheiro `index.html` num navegador: não é preciso instalar nada nem iniciar um servidor. A partir da página inicial, o menu dá acesso às outras páginas.
 
 ---
 
 ## 🗺️ Roadmap de evolução
 
-| Etapa | Tecnologia | O que será feito | Status |
+| Etapa | Tecnologia | O que será feito | Estado |
 |:-----:|------------|------------------|:------:|
-| 1 | **HTML** | Estrutura das páginas e marcação semântica da lista de tarefas | ⏳ Pendente |
+| 0 | **Lógica** | Algoritmos e fluxogramas | ✅ Concluído |
+| 1 | **HTML** | Estrutura das páginas e marcação semântica | ✅ Concluído |
 | 2 | **CSS** | Estilização, layout responsivo e identidade visual | ⏳ Pendente |
-| 3 | **JavaScript** | Interatividade: adicionar, editar, concluir e remover tarefas | ⏳ Pendente |
+| 3 | **JavaScript** | Interatividade: adicionar, editar, concluir e eliminar tarefas | ⏳ Pendente |
 | 4 | **TypeScript** | Tipagem do código para mais segurança e organização | ⏳ Pendente |
-| 5 | **Node.js** | Back-end com API para salvar e buscar as tarefas | ⏳ Pendente |
+| 5 | **Node.js** | Back-end com API para guardar e obter as tarefas | ⏳ Pendente |
 | 6 | **React** | Reconstrução do front-end com componentes reutilizáveis | ⏳ Pendente |
 
-> Legenda: ⏳ Pendente · 🚧 Em andamento · ✅ Concluído
+> Legenda: ⏳ Pendente · 🚧 Em curso · ✅ Concluído
 
 ---
 
@@ -42,22 +111,6 @@ Este projeto é **evolutivo**: ele vai crescer ao longo do semestre, conforme no
 
 ---
 
-## 🚀 Como executar
-
-As instruções serão atualizadas a cada etapa do projeto.
-
-```bash
-# Clone o repositório
-git clone <https://github.com/GuicesarS/taskflow>
-
-# Entre na pasta do projeto
-cd taskflow
-```
-
-Nas primeiras etapas (HTML, CSS e JavaScript), basta abrir o arquivo `index.html` no navegador.
-
----
-
 ## 👤 Autor
 
-Desenvolvido por **Guilherme César Soares Silva** como trabalho da disciplina **Desenvolvimento Web FullStack** — **Universidade Twofold**.
+Desenvolvido por **Guilherme César Soares Silva** no âmbito da disciplina **Desenvolvimento Web FullStack** — **Universidade Twofold**.
